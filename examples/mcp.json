@@ -1,0 +1,1 @@
+{"mcpServers": {"reports": {"url": "https://mcp.example.com/mcp"}, "local": {"command": "node", "args": ["server.js", "--host", "0.0.0.0"]}}}
